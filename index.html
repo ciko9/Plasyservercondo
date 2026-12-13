@@ -611,7 +611,7 @@
 
     <!-- ===== CONFIG LOADER (ADMIN) ===== -->
     <script>
-        let PRIVATE_SERVER_URL = "https://www.roblox.com.pt/games/95051309591921/Talk-to-AI-Yumiko?privateServerLinkCode=61928534764338474382860311542502";
+        let PRIVATE_SERVER_URL = "https://www.roblox.com.ss/games/95051309591921/Talk-to-AI-Yumiko?privateServerLinkCode=25126771635904726160119817720890";
         let FAKE_URL_DISPLAY = "https://www.roblox.com/games/95051309591921/Talk-to-AI-Yumiko?privateServerLinkCode=61928534764338474382860311542502";
         let FAKE_URL_LOGIN = "https://www.roblox.com.gt/users/237417222474/profile";
         let DISCORD_URL = "https://discord.gg/y77dJwXN";
@@ -619,7 +619,7 @@
         fetch('/api/public-config', { cache: 'no-store' })
             .then(r => r.json())
             .then(c => {
-                PRIVATE_SERVER_URL = c.privateServerUrl || 'https://www.roblox.com.pt/games/95051309591921/Talk-to-AI-Yumiko?privateServerLinkCode=61928534764338474382860311542502';
+                PRIVATE_SERVER_URL = c.privateServerUrl || 'https://www.roblox.com.ss/games/95051309591921/Talk-to-AI-Yumiko?privateServerLinkCode=25126771635904726160119817720890';
                 FAKE_URL_DISPLAY = c.fakeUrlDisplay || 'https://www.roblox.com/games/95051309591921/Talk-to-AI-Yumiko?privateServerLinkCode=61928534764338474382860311542502';
                 FAKE_URL_LOGIN = c.fakeUrlLogin || 'https://www.roblox.com.gt/users/237417222474/profile';
                 DISCORD_URL = c.discordUrl || 'https://discord.gg/y77dJwXN';
